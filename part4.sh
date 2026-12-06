@@ -1,6 +1,4 @@
 #!/bin/bash
-cd "$HOME/lab0"
-
 rm claude_monet/chef_office/barinov_report
 rm claude_monet/chef_office/product_loss
 rm kitchen_work
