@@ -1,4 +1,3 @@
-#!/bin/bash
 cd "$HOME/lab0"
 mkdir -p claude_monet/kitchen/hot_station
 mkdir -p claude_monet/kitchen/cold_station

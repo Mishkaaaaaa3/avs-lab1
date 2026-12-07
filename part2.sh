@@ -1,4 +1,3 @@
-#!/bin/bash
 cp claude_monet/chef_office/barinov_report claude_monet/staff_room/shift_order
 cp -r claude_monet/kitchen/cold_station claude_monet/staff_room/cold_backup
 ln -s ../pantry/missing_products claude_monet/chef_office/product_loss
